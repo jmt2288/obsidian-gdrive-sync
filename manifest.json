@@ -1,0 +1,9 @@
+{
+  "id": "simple-gdrive-sync",
+  "name": "Simple Google Drive Sync",
+  "version": "0.0.1",
+  "minAppVersion": "1.4.0",
+  "description": "Simple, minimal, mobile-friendly Google Drive vault sync using your own Google Cloud OAuth app and drive.file scope.",
+  "author": "jmt2288",
+  "isDesktopOnly": false
+}

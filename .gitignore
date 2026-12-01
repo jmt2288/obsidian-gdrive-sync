@@ -1,0 +1,7 @@
+node_modules/
+main.js
+*.map
+data.json
+sync-state.json
+.DS_Store
+Thumbs.db

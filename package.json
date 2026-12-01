@@ -1,0 +1,27 @@
+{
+  "name": "obsidian-simple-gdrive-sync",
+  "version": "0.0.1",
+  "description": "Simple, minimal, mobile-friendly Google Drive vault sync plugin for Obsidian using your own Google Cloud OAuth app and drive.file scope.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "obsidian",
+    "obsidian-plugin",
+    "google-drive",
+    "sync",
+    "mobile"
+  ],
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "obsidian": "^1.7.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
